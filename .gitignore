@@ -11,3 +11,5 @@ parquet/SciQAG_filter.parquet
 parquet/SlideVQA_filter.parquet
 parquet/TAT-DQA_filter.parquet
 parquet/Wiki-ss_filter.parquet
+extracted_text_files/TAT-DQA_extracted_corpus.parquet
+extracted_text_files/Wiki-ss_extracted_corpus.parquet
