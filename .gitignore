@@ -1,0 +1,13 @@
+extracted_text_files/ArxivQA_extracted_corpus.parquet
+extracted_text_files/DUDE_extracted_corpus.parquet
+extracted_text_files/MP-DocVQA_extracted_corpus.parquet
+extracted_text_files/SciQAG_extracted_corpus.parquet
+extracted_text_files/SlideVQA_extracted_corpus.parquet
+parquet/ArxivQA_filter.parquet
+parquet/DUDE_filter.parquet
+parquet/MMDocIR_text_layouts.parquet
+parquet/MP-DocVQA_filter.parquet
+parquet/SciQAG_filter.parquet
+parquet/SlideVQA_filter.parquet
+parquet/TAT-DQA_filter.parquet
+parquet/Wiki-ss_filter.parquet
