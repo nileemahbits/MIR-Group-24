@@ -13,3 +13,17 @@ parquet/TAT-DQA_filter.parquet
 parquet/Wiki-ss_filter.parquet
 extracted_text_files/TAT-DQA_extracted_corpus.parquet
 extracted_text_files/Wiki-ss_extracted_corpus.parquet
+jsonl/ArxivQA_train.jsonl
+jsonl/DUDE_train.jsonl
+jsonl/MP-DocVQA_train.jsonl
+jsonl/SciQAG_train.jsonl
+jsonl/SlideVQA_train.jsonl
+jsonl/TAT-DQA_train.jsonl
+jsonl/Wiki-ss_train.jsonl
+extracted_data/DUDE_extracted_corpus.parquet
+extracted_data/MP-DocVQA_extracted_corpus.parquet
+extracted_data/SlideVQA_extracted_corpus.parquet
+extracted_data/TAT-DQA_extracted_corpus.parquet
+extracted_data/ArxivQA_extracted_corpus.parquet
+extracted_data/SciQAG_extracted_corpus.parquet
+extracted_data/Wiki-ss_extracted_corpus.parquet
