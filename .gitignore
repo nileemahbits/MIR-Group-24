@@ -24,3 +24,6 @@ extracted_data/DUDE_extracted_corpus.parquet
 extracted_data/MP-DocVQA_extracted_corpus.parquet
 extracted_data/SlideVQA_extracted_corpus.parquet
 extracted_data/TAT-DQA_extracted_corpus.parquet
+extracted_data/ArxivQA_extracted_corpus.parquet
+extracted_data/SciQAG_extracted_corpus.parquet
+extracted_data/Wiki-ss_extracted_corpus.parquet
