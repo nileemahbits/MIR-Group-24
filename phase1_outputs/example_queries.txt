@@ -1,0 +1,117 @@
+================================================================================
+Query: 'quarterly revenue growth and operating margin guidance'
+  Boolean: 1 matching pages
+    #1 [TAT-DQA] File: TAT-DQA::stmicroelectronics_2019 | Page: 39
+      Snippet: "Based onindustry data published by WSTS,semiconductor industry revenues in 2019 decreased ..."
+  TF-IDF top 3:
+    #1 [SlideVQA] File: SlideVQA::q4-2015-office-market-trends-160111194505 | Page: 13 | Score: 0.3370
+      Snippet: "# For the first time this cycle, quarterly occupancy growth totaled 0.5 percent of invento..."
+    #2 [SlideVQA] File: SlideVQA::uswirelessmarkettrendsq22015-151005173728-lva1-app6892 | Page: 10 | Score: 0.3318
+      Snippet: "# Wireless operating margins..."
+    #3 [TAT-DQA] File: TAT-DQA::ringcentral_2019 | Page: 109 | Score: 0.2693
+      Snippet: "# APPENDIX A-2019 # To RingCentral, Inc. Executive Bonus Plan 2019 Performance Goals [TABL..."
+  BM25 top 3:
+    #1 [TAT-DQA] File: TAT-DQA::ringcentral_2019 | Page: 109 | Score: 33.0892
+      Snippet: "# APPENDIX A-2019 # To RingCentral, Inc. Executive Bonus Plan 2019 Performance Goals [TABL..."
+    #2 [TAT-DQA] File: TAT-DQA::tpg-telecom-limited_2019 | Page: 8 | Score: 26.8888
+      Snippet: "# TPGTelecomLimitedanditscontrolledentities Directors'report For the year ended 31 July 20..."
+    #3 [TAT-DQA] File: TAT-DQA::stmicroelectronics_2019 | Page: 39 | Score: 26.2824
+      Snippet: "Based onindustry data published by WSTS,semiconductor industry revenues in 2019 decreased ..."
+================================================================================
+Query: 'indemnification obligations and breach of contract remedies'
+  Boolean: 0 matching pages
+  TF-IDF top 3:
+    #1 [SlideVQA] File: SlideVQA::remedies-140413023149-phpapp01 | Page: 21 | Score: 0.3304
+      Snippet: "# Conclusion Two remedies available to an innocent party when there is a breach of contrac..."
+    #2 [SlideVQA] File: SlideVQA::slideshareversionoftroubleshootingkafkafromincidenttoresolution-151119214543-lva1-app6891 | Page: 8 | Score: 0.2759
+      Snippet: "# Remediation Shifted site traffic to another data center..."
+    #3 [SlideVQA] File: SlideVQA::remedies-140413023149-phpapp01 | Page: 3 | Score: 0.2338
+      Snippet: "# Rescission of Contract Section 40 of CA When a party to a contract has refused to perfor..."
+  BM25 top 3:
+    #1 [DUDE] File: DUDE::ed81b1f8ae13fabaedb7fab827bd752c | Page: 14 | Score: 32.1101
+      Snippet: "N.Severability.Shouldacourtofcompetentjurisdictionfindanyprovisionof this Agreement tobeun..."
+    #2 [SlideVQA] File: SlideVQA::remedies-140413023149-phpapp01 | Page: 21 | Score: 28.8535
+      Snippet: "# Conclusion Two remedies available to an innocent party when there is a breach of contrac..."
+    #3 [TAT-DQA] File: TAT-DQA::sunpower-corporation_2019 | Page: 137 | Score: 26.9598
+      Snippet: "a “Cash Grant”).Further, in connection with our sale of residential lease assets in fiscal..."
+================================================================================
+Query: 'net income year over year increase'
+  Boolean: 614 matching pages
+    #1 [DUDE] File: DUDE::afe620b9beac86c1027b96d31d396407 | Page: 19
+      Snippet: "CASHFLOWSTATEMENTFORTHEYEARENDEDMARCH31,2003 [TABLE] Rupees in lacs For the year ended | 3..."
+    #2 [DUDE] File: DUDE::c934739f92ee26db00c18b35dccb5cc8 | Page: 10
+      Snippet: "# SBSTECHNOLOGIES,INC.ANDSUBSIDIARIES # NOTESTOCONSOLIDATEDFINANCIALSTATEMENTS-(Continued)..."
+    #3 [DUDE] File: DUDE::d9cc555a47345770b3b4e03af133d0d0 | Page: 3
+      Snippet: "# Tobean"OnlyOne"companyinAsiawithglobal managementexpertise,we are accelerating growthand..."
+  TF-IDF top 3:
+    #1 [SlideVQA] File: SlideVQA::managingriskfromtoptobottombyericpesik-141201160350-conversion-gate02 | Page: 12 | Score: 0.3900
+      Snippet: "# Net Profit Margin Year -3 Year -2 Year -1 Year 0 Year +l Year +2 Year +3 Companies that ..."
+    #2 [SlideVQA] File: SlideVQA::multiplusapresentacaoinstitucional20140112eng-140530103121-phpapp02 | Page: 34 | Score: 0.3421
+      Snippet: "# Income statement (1/2)..."
+    #3 [SlideVQA] File: SlideVQA::multiplusapresentacaoinvestidor20140508eng-140521095025-phpapp02 | Page: 29 | Score: 0.3421
+      Snippet: "# Income statement (1/2)..."
+  BM25 top 3:
+    #1 [TAT-DQA] File: TAT-DQA::kemet-corporation_2019 | Page: 49 | Score: 21.4944
+      Snippet: "Segment operating income of $348.2million for fiscal year 2019 increased $113.7 million or..."
+    #2 [TAT-DQA] File: TAT-DQA::navios-maritime-holdings-inc_2019 | Page: 98 | Score: 21.1569
+      Snippet: "# TableofContents December 31, 2018. Please refer to Note 3 to the Consolidated Financial ..."
+    #3 [TAT-DQA] File: TAT-DQA::mimecast-limited_2019 | Page: 51 | Score: 20.7767
+      Snippet: "Generalandadministrativeexpenses General and administrative expenses increased S9.1 millio..."
+================================================================================
+Query: 'termination of agreement notice period'
+  Boolean: 14 matching pages
+    #1 [DUDE] File: DUDE::a6a8fa32c2b85d8df72d01e175f0f8e4 | Page: 1
+      Snippet: "(b)Upon full execution and delivery to all parties of this Agreement, Buyer will deposit w..."
+    #2 [DUDE] File: DUDE::b541b8b8af0c70ea37016cf67a1c18aa | Page: 1
+      Snippet: "(i) An exclusive license,irrevocable during the term of this Agreement,to enter upon and u..."
+    #3 [TAT-DQA] File: TAT-DQA::gaslog-ltd_2019 | Page: 122
+      Snippet: "between GasLog LNG Services and Egypt LNG,the vessel has operated under our technical mana..."
+  TF-IDF top 3:
+    #1 [SlideVQA] File: SlideVQA::partnershipact1932-141126195248-conversion-gate01 | Page: 10 | Score: 0.2178
+      Snippet: "# Partnership at Will [Sec.7 read with Sec.43)] When there is no provision in partnership ..."
+    #2 [SlideVQA] File: SlideVQA::dnasequencing-141109105933-conversion-gate01 | Page: 7 | Score: 0.2116
+      Snippet: "# Chain Termination (Sanger) Sequencing..."
+    #3 [DUDE] File: DUDE::fa04d4c22df88a4b3da7c7856df2e5ac | Page: 11 | Score: 0.2113
+      Snippet: "annual audited financial statements,Form 990, By-laws, Charter, listing of the members of ..."
+  BM25 top 3:
+    #1 [DUDE] File: DUDE::a6a8fa32c2b85d8df72d01e175f0f8e4 | Page: 1 | Score: 22.6859
+      Snippet: "(b)Upon full execution and delivery to all parties of this Agreement, Buyer will deposit w..."
+    #2 [TAT-DQA] File: TAT-DQA::xperi-corporation_2019 | Page: 74 | Score: 21.7429
+      Snippet: "The Company extends change in control payments and benefits because they are essential to ..."
+    #3 [DUDE] File: DUDE::ed81b1f8ae13fabaedb7fab827bd752c | Page: 9 | Score: 21.2929
+      Snippet: "the Contractor anyother charges orfees and the Contractor will not be entitled to any addi..."
+================================================================================
+Query: 'revenue AND margin NOT loss'
+  Boolean: 242 matching pages
+    #1 [DUDE] File: DUDE::30d803d43ce76f356966e3325c49186f | Page: 1
+      Snippet: "# FEDERALTAXLAW Federal taxlaw severelyrestricts the flexibility of theState in issuing ta..."
+    #2 [DUDE] File: DUDE::2d89b0ff9f7658464076faa48de8f700 | Page: 0
+      Snippet: "# Report of the Board of Directors # Results For the year ended 31December 2009,the Groupr..."
+    #3 [DUDE] File: DUDE::8dc7ae69eb12e09a99ab3540deac8a7c | Page: 3
+      Snippet: "C.“"Competitively Sensitive Information” means any non-public information of Defendants or..."
+  TF-IDF top 3:
+    #1 [SlideVQA] File: SlideVQA::costtoserveinyourwarehouse5thingsyoushouldknow-140627101526-phpapp01 | Page: 5 | Score: 0.4492
+      Snippet: "# Volume increases losses When your margins on a customer are negative increasing volume i..."
+    #2 [SlideVQA] File: SlideVQA::uswirelessmarkettrendsq22015-151005173728-lva1-app6892 | Page: 10 | Score: 0.3854
+      Snippet: "# Wireless operating margins..."
+    #3 [SlideVQA] File: SlideVQA::y0khqhemtnmrgiqeqpuj-signature-8890eb11960329461e3dbecbe9a455fe3d767dcfe380c458bb2d54125399b266-poli-150417113731-conversion-gate02 | Page: 11 | Score: 0.3622
+      Snippet: "# Revenues, by Major Source..."
+  BM25 top 3:
+    #1 [SlideVQA] File: SlideVQA::3q15externalearningspresentation2015-10-28-final-151028111240-lva1-app6891 | Page: 16 | Score: 18.8464
+      Snippet: "# ScheduleToReconcileToNon-GAAPFinancial Metrics Network Access Margin($) is defined as to..."
+    #2 [TAT-DQA] File: TAT-DQA::mobileiron-inc_2019 | Page: 46 | Score: 18.5328
+      Snippet: "ReconciliationofNon-GAAPFinancialMeasures The following tables reconcile the most directly..."
+    #3 [TAT-DQA] File: TAT-DQA::united-micro-electronics-corp_2019 | Page: 58 | Score: 16.7536
+      Snippet: "[TABLE] 2017 | 2018 | 2019 Non-controlling interests | (2.0) | (3.0) | (2.4) Totalcomprehe..."
+================================================================================
+Phrase query: 'consolidated statements of cash flows' -> 82 pages with the exact phrase
+    #1 [SlideVQA] File: SlideVQA::online-raeannbailey-coca-colaco-140508013916-phpapp02 | Page: 12
+      Snippet: "# Consolidated Statements of # Cash Flows Year Ending December31 (In millions) 2011 2010 2..."
+    #2 [TAT-DQA] File: TAT-DQA::vodafone-group-plc_2019 | Page: 36
+      Snippet: "# Liquidityandcapitalresources # Operating freecashflow Our liquidity and working capital ..."
+    #3 [TAT-DQA] File: TAT-DQA::vodafone-group-plc_2019 | Page: 144
+      Snippet: "# Assetsandliabilitiesheldforsale Assets and liabilities held for sale at 31 March 2019 re..."
+    #4 [TAT-DQA] File: TAT-DQA::vodafone-group-plc_2019 | Page: 161
+      Snippet: "# Notes to the consolidated financial statements (continued) # 20.Borrowingsand capitalres..."
+    #5 [TAT-DQA] File: TAT-DQA::vodafone-group-plc_2019 | Page: 187
+      Snippet: "Notes to the consolidated financial statements (continued) # 29.Relatedpartytransactions T..."
