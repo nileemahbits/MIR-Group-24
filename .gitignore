@@ -27,3 +27,12 @@ extracted_data/TAT-DQA_extracted_corpus.parquet
 extracted_data/ArxivQA_extracted_corpus.parquet
 extracted_data/SciQAG_extracted_corpus.parquet
 extracted_data/Wiki-ss_extracted_corpus.parquet
+
+# phase 5: downloads, page images / crops and embeddings are large -> not committed
+data/
+phase5_outputs/prepared/
+phase5_outputs/emb/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv
