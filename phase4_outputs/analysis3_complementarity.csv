@@ -1,0 +1,6 @@
+,score
+bm25 recall@100,0.093
+sbert_dot recall@100,0.59
+oracle union recall@100,0.612
+bm25 nDCG@10,0.057
+oracle better-rank nDCG@10,0.345
