@@ -1,0 +1,4 @@
+,ndcg@10,delta vs bm25,p,significant
+tfidf,0.0404,-0.0167,0.0,yes
+sbert_cos,0.3106,0.2534,0.0,yes
+sbert_dot,0.3253,0.2682,0.0,yes

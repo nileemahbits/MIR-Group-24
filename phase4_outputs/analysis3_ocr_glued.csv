@@ -1,0 +1,5 @@
+,glued gold page  n=222,clean gold page  n=1878,retained
+tfidf,0.012,0.044,0.27
+bm25,0.038,0.059,0.64
+sbert_cos,0.129,0.332,0.39
+sbert_dot,0.14,0.347,0.4
